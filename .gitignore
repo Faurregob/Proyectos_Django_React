@@ -1,0 +1,15 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Django
+db.sqlite3
+
+# Variables de entorno (claves y datos privados)
+.env
+
+# React
+node_modules/
+dist/
